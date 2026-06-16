@@ -1,0 +1,32 @@
+{
+  "id": "template_07",
+  "name": "Photo Focused",
+  "category": "Premium",
+  "assets": {
+    "background": "bg_07",
+    "border": "border_07",
+    "header": "header_02",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Playfair Display",
+    "bodyFont": "Lora",
+    "hindiFont": "Mukta"
+  },
+  "layout": {
+    "photoTreatment": "royal-dome",
+    "sectionStyle": "standard",
+    "layoutStructure": "two-column-asymmetric",
+    "headerPosition": "top-center"
+  },
+  "spacing": {
+    "padding": "30px 40px",
+    "itemGap": "8px",
+    "sectionGap": "16px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}

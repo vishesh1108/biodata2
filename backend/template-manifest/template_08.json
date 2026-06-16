@@ -1,0 +1,32 @@
+{
+  "id": "template_08",
+  "name": "Balanced Modern",
+  "category": "Minimal",
+  "assets": {
+    "background": "bg_08",
+    "border": "border_05",
+    "header": "header_05",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Outfit",
+    "bodyFont": "Outfit",
+    "hindiFont": "Mukta"
+  },
+  "layout": {
+    "photoTreatment": "rounded-rect",
+    "sectionStyle": "minimal",
+    "layoutStructure": "one-column",
+    "headerPosition": "top-center"
+  },
+  "spacing": {
+    "padding": "30px 40px",
+    "itemGap": "8px",
+    "sectionGap": "16px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}

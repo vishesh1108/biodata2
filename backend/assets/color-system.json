@@ -1,0 +1,90 @@
+{
+  "template_01": {
+    "name": "Traditional Heritage",
+    "primary": "#800020",
+    "secondary": "#D4AF37",
+    "accent": "#B22222",
+    "background": "#FDFBF7",
+    "text": "#2C2C2C",
+    "sectionHeaderBg": "#F5EFE6",
+    "cardBg": "#FFFFFF",
+    "border": "#800020"
+  },
+  "template_02": {
+    "name": "Warm Premium",
+    "primary": "#8B0000",
+    "secondary": "#C5A059",
+    "accent": "#A0522D",
+    "background": "#FAF6F0",
+    "text": "#3E2723",
+    "sectionHeaderBg": "#EFEBE9",
+    "cardBg": "#FFFFFF",
+    "border": "#C5A059"
+  },
+  "template_03": {
+    "name": "Classic Family",
+    "primary": "#1D3557",
+    "secondary": "#C5A880",
+    "accent": "#457B9D",
+    "background": "#F8F9FA",
+    "text": "#1C2541",
+    "sectionHeaderBg": "#E9ECEF",
+    "cardBg": "#FFFFFF",
+    "border": "#1D3557"
+  },
+  "template_04": {
+    "name": "Hindi First",
+    "primary": "#D84315",
+    "secondary": "#FFB300",
+    "accent": "#BF360C",
+    "background": "#FFFDF0",
+    "text": "#4A0E17",
+    "sectionHeaderBg": "#FFF8E1",
+    "cardBg": "#FFFFFF",
+    "border": "#D84315"
+  },
+  "template_05": {
+    "name": "Minimal Elegant",
+    "primary": "#2B2D42",
+    "secondary": "#8D99AE",
+    "accent": "#EF233C",
+    "background": "#F4F4F9",
+    "text": "#1A1A1A",
+    "sectionHeaderBg": "#EDF2F4",
+    "cardBg": "#FFFFFF",
+    "border": "#2B2D42"
+  },
+  "template_06": {
+    "name": "Formal Structured",
+    "primary": "#4E342E",
+    "secondary": "#8D6E63",
+    "accent": "#3E2723",
+    "background": "#F5EBE0",
+    "text": "#2A1A10",
+    "sectionHeaderBg": "#E8D8C8",
+    "cardBg": "#FFFFFF",
+    "border": "#4E342E"
+  },
+  "template_07": {
+    "name": "Photo Focused",
+    "primary": "#C88A8A",
+    "secondary": "#DFBA73",
+    "accent": "#B07D7D",
+    "background": "#FFF5F5",
+    "text": "#333333",
+    "sectionHeaderBg": "#FFE4E4",
+    "cardBg": "#FFFFFF",
+    "border": "#C88A8A"
+  },
+  "template_08": {
+    "name": "Balanced Modern",
+    "primary": "#0F4C5C",
+    "secondary": "#84A98C",
+    "accent": "#E36414",
+    "background": "#F1F7F6",
+    "text": "#2F3E46",
+    "sectionHeaderBg": "#E5ECEB",
+    "cardBg": "#FFFFFF",
+    "border": "#0F4C5C"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "template_06",
+  "name": "Formal Structured",
+  "category": "Traditional",
+  "assets": {
+    "background": "bg_06",
+    "border": "border_06",
+    "header": "header_06",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Roboto Serif",
+    "bodyFont": "Roboto",
+    "hindiFont": "Mukta"
+  },
+  "layout": {
+    "photoTreatment": "right-rect",
+    "sectionStyle": "standard",
+    "layoutStructure": "two-column",
+    "headerPosition": "top-center"
+  },
+  "spacing": {
+    "padding": "30px 35px",
+    "itemGap": "6px",
+    "sectionGap": "12px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}

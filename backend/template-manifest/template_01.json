@@ -1,0 +1,30 @@
+{
+  "id": "template_01",
+  "name": "Tanvi Bansal Style",
+  "category": "Premium",
+  "assets": {
+    "background": "bg_mvp_01",
+    "border": "border_mvp_01",
+    "header": "",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Playfair Display",
+    "bodyFont": "Lora"
+  },
+  "layout": {
+    "photoTreatment": "circle-frame",
+    "sectionStyle": "standard",
+    "layoutStructure": "tanvi-split"
+  },
+  "spacing": {
+    "padding": "30px 40px",
+    "itemGap": "6px",
+    "sectionGap": "12px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}

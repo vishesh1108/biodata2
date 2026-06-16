@@ -1,0 +1,30 @@
+{
+  "id": "template_05",
+  "name": "Ornate Hindi Ganesha",
+  "category": "Traditional",
+  "assets": {
+    "background": "bg_mvp_05",
+    "border": "border_mvp_05",
+    "header": "header_ganesha",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Rozha One",
+    "bodyFont": "Mukta"
+  },
+  "layout": {
+    "photoTreatment": "rounded-rect-gold-frame",
+    "sectionStyle": "crimson-banner",
+    "layoutStructure": "two-column-right-photo"
+  },
+  "spacing": {
+    "padding": "30px 40px",
+    "itemGap": "8px",
+    "sectionGap": "16px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}

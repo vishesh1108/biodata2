@@ -1,0 +1,30 @@
+{
+  "id": "template_02",
+  "name": "Golden Corner Scroll",
+  "category": "Elegant",
+  "assets": {
+    "background": "bg_mvp_02",
+    "border": "border_mvp_02",
+    "header": "",
+    "divider": "divider"
+  },
+  "typography": {
+    "headingFont": "Cinzel",
+    "bodyFont": "Lora"
+  },
+  "layout": {
+    "photoTreatment": "rounded-rect",
+    "sectionStyle": "standard",
+    "layoutStructure": "two-column-right-photo"
+  },
+  "spacing": {
+    "padding": "35px 45px",
+    "itemGap": "8px",
+    "sectionGap": "16px"
+  },
+  "renderRules": {
+    "growSections": true,
+    "shrinkFontOnOverflow": true,
+    "maxPageHeight": 1123
+  }
+}
